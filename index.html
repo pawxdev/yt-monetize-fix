@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Professional help for YouTube monetization issues — inauthentic content, reused content, rejected applications and appeals. Channel audit, video-wise fix list and re-application plan for ₹999." />
+<meta name="description" content="Professional help for YouTube monetization issues — inauthentic content, reused content, rejected applications and appeals. Channel audit, video-wise fix list and re-application plan for ₹1,500. Use coupon code FIRST to pay ₹999." />
 <link rel="icon" href="data:," />
-<title>YouTube Monetization Issue Solve — ₹999</title>
+<title>YouTube Monetization Issue Solve — ₹1,500</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -87,6 +87,21 @@
   .price-row{display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin:26px 0 10px}
   .price{font-family:"Outfit"; font-size:44px; font-weight:900; letter-spacing:-.03em; line-height:1}
   .price small{font-size:15px; font-weight:700; color:var(--muted); letter-spacing:0}
+  [hidden]{display:none!important}
+  .was{color:var(--muted); text-decoration:line-through; font-weight:800}
+  .price .was{font-size:24px; margin-right:6px}
+  .amount-line .was{font-family:"Outfit"; font-size:19px; margin-right:8px}
+  .coupon-box{border:1.5px dashed var(--line); border-radius:16px; padding:14px; margin-bottom:16px; background:var(--surface2)}
+  .coupon-box label{display:block; font-weight:800; font-size:14px; margin-bottom:8px}
+  .coupon-row{display:flex; gap:10px}
+  .coupon-row input{flex:1; min-width:0; text-transform:uppercase}
+  .coupon-row .btn{flex:none; padding:14px 20px; font-size:15px; min-height:54px}
+  .coupon-hint{font-size:13px; color:var(--muted); font-weight:700; margin-top:8px}
+  .coupon-msg{font-size:14px; font-weight:800; margin-top:10px; display:none}
+  .coupon-msg.show{display:block}
+  .coupon-msg.ok{color:var(--green)}
+  .coupon-msg.err{color:var(--red)}
+  .coupon-remove{margin-top:10px; background:none; border:none; padding:8px 0; font-weight:800; font-size:14px; color:var(--red); cursor:pointer; text-decoration:underline}
   .btn{
     display:inline-flex; align-items:center; justify-content:center; gap:9px;
     background:var(--red); color:#fff; border:0; cursor:pointer; text-decoration:none;
@@ -335,7 +350,7 @@
       <a href="#issues">Issues</a>
       <a href="#included">What&rsquo;s Included</a>
       <a href="#faq">FAQ</a>
-      <a class="top-cta" href="#payment">Get Access — ₹999</a>
+      <a class="top-cta" href="#payment">Get Access — <span class="js-amt">₹1,500</span></a>
     </nav>
   </div>
 </header>
@@ -349,12 +364,12 @@
         <h1>Monetization suspended?<br>Fix your <span class="red">inauthentic content</span> issue.</h1>
         <p class="sub">Has your channel been flagged for <b>inauthentic content</b> or <b>reused content</b>, or was your monetization application rejected? Understand exactly what went wrong, fix it correctly, and re-apply with a clear, professional plan.</p>
         <div class="price-row">
-          <div class="price">₹999 <small>/ one-time</small></div>
+          <div class="price"><span class="was js-was" hidden>₹1,500</span><span class="js-amt">₹1,500</span> <small>/ one-time</small></div>
           <a class="btn" href="#payment">Get Access
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
         </div>
-        <p class="micro">Scan the QR code and pay ₹999 &rarr; submit your UTR &rarr; get access after verification.</p>
+        <p class="micro">Use coupon code <b>FIRST</b> at payment to pay ₹999 instead of ₹1,500 (save ₹501). Scan the QR code and pay <span class="js-amt">₹1,500</span> &rarr; submit your UTR &rarr; get access after verification.</p>
         <div class="ticks">
           <span><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg> Full channel audit</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg> Video-wise fix list</span>
@@ -447,7 +462,7 @@
   <section id="included" style="padding-top:6px">
     <div class="wrap">
       <div class="sec-head">
-        <h2>What you get for ₹999</h2>
+        <h2>What you get for <span class="js-amt">₹1,500</span></h2>
         <p>Once your payment is verified, you receive the following — based on an actual review of your channel, not guesswork.</p>
       </div>
       <div class="get-grid">
@@ -480,7 +495,7 @@
       </div>
       <div class="steps">
         <div class="step"><div class="n">01</div>
-          <h3>Scan the QR code and pay ₹999</h3>
+          <h3>Scan the QR code and pay <span class="js-amt">₹1,500</span></h3>
           <p>Pay using the UPI QR code below with Google Pay, PhonePe, Paytm, or any UPI app.</p>
         </div>
         <div class="step"><div class="n">02</div>
@@ -500,25 +515,35 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>Make your payment &amp; submit your UTR</h2>
-        <p>Scan the QR code to pay ₹999, then complete the form with your details and UTR number.</p>
+        <p>Scan the QR code to pay <span class="js-amt">₹1,500</span> (or apply coupon code <b>FIRST</b> below to pay ₹999), then complete the form with your details and UTR number.</p>
       </div>
       <div class="pay-grid">
 
         <div class="card">
           <h3>Pay via UPI QR code</h3>
-          <p class="lead">Tap the button below to pay ₹999 directly in your UPI app, or scan the QR code.</p>
-          <a class="btn" href="upi://pay?pa=9767690848-2@ibl&pn=JAI%20BALAJI%20AMBERAO&am=999&cu=INR&tn=YouTube%20Monetization%20Issue%20Solve" style="width:100%;justify-content:center;margin-bottom:10px">Pay ₹999 — Open UPI App</a>
-          <p class="micro" style="text-align:center;margin-bottom:14px">On mobile, this opens Google Pay / PhonePe / Paytm with ₹999 filled in. If the app does not open, scan the QR code below.</p>
+          <p class="lead">Tap the button below to pay <span class="js-amt">₹1,500</span> directly in your UPI app, or scan the QR code and enter <span class="js-amt">₹1,500</span> as the amount.</p>
+          <div class="coupon-box">
+            <label for="couponCode">Discount coupon</label>
+            <div class="coupon-row">
+              <input id="couponCode" type="text" placeholder="Enter coupon code" autocomplete="off" autocapitalize="characters">
+              <button class="btn" type="button" id="couponApply">Apply</button>
+            </div>
+            <p class="coupon-hint">Use code <b>FIRST</b> to pay ₹999 instead of ₹1,500.</p>
+            <p class="coupon-msg" id="couponMsg" role="status" aria-live="polite"></p>
+            <button class="coupon-remove" type="button" id="couponRemove" hidden>Remove coupon</button>
+          </div>
+          <a class="btn" id="payBtn" href="upi://pay?pa=9767690848-2@ibl&pn=JAI%20BALAJI%20AMBERAO&am=1500&cu=INR&tn=YouTube%20Monetization%20Issue%20Solve" style="width:100%;justify-content:center;margin-bottom:10px">Pay <span class="js-amt">₹1,500</span> — Open UPI App</a>
+          <p class="micro" style="text-align:center;margin-bottom:14px">On mobile, this opens Google Pay / PhonePe / Paytm with <span class="js-amt">₹1,500</span> filled in. If the app does not open, scan the QR code below and enter <span class="js-amt">₹1,500</span> as the amount.</p>
           <figure class="qr-frame" style="margin-top:0;margin-bottom:0">
-            <img src="data:image/png;base64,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" alt="UPI QR code for the ₹999 payment" width="500" height="500" loading="lazy">
-            <figcaption>Scan to pay ₹999</figcaption>
+            <img src="data:image/png;base64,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" alt="UPI QR code for payment" width="500" height="500" loading="lazy">
+            <figcaption>Scan to pay <span class="js-amt">₹1,500</span></figcaption>
           </figure>
           <div class="qr-actions">
-            <a class="btn ghost" href="data:image/png;base64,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" download="upi-qr-999.png">Download QR</a>
+            <a class="btn ghost" href="data:image/png;base64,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" download="upi-qr.png">Download QR</a>
           </div>
-          <div class="amount-line"><span>Total amount</span><span class="amt">₹999</span></div>
+          <div class="amount-line"><span>Total amount</span><span><span class="was js-was" hidden>₹1,500</span><span class="amt js-amt">₹1,500</span></span></div>
           <div class="pay-apps"><span>Google Pay</span><span>PhonePe</span><span>Paytm</span><span>BHIM UPI</span></div>
-          <div class="warn">Paying from the same phone? Tap &ldquo;Pay ₹999 — Open UPI App&rdquo; above, or download the QR code and upload it in your UPI app&rsquo;s scanner. Please keep your payment screenshot safe — your UTR number is on it.</div>
+          <div class="warn">Paying from the same phone? Tap &ldquo;Pay <span class="js-amt">₹1,500</span> — Open UPI App&rdquo; above, or download the QR code and upload it in your UPI app&rsquo;s scanner. Please keep your payment screenshot safe — your UTR number is on it.</div>
         </div>
 
         <div class="card">
@@ -624,18 +649,79 @@
 </main>
 
 <footer>
-  <div class="wrap">YouTube Monetization Issue Solve · ₹999 one-time · UPI payment with UTR verification</div>
+  <div class="wrap">YouTube Monetization Issue Solve · <span class="js-amt">₹1,500</span> one-time · UPI payment with UTR verification</div>
 </footer>
 
 <div class="sticky-cta">
   <div class="sticky-in">
-    <div class="p">₹999<small>one-time · full access</small></div>
-    <a class="btn" href="upi://pay?pa=9767690848-2@ibl&pn=JAI%20BALAJI%20AMBERAO&am=999&cu=INR&tn=YouTube%20Monetization%20Issue%20Solve">Pay ₹999</a>
+    <div class="p"><span class="js-amt">₹1,500</span><small>one-time · full access</small></div>
+    <a class="btn" id="stickyPayBtn" href="upi://pay?pa=9767690848-2@ibl&pn=JAI%20BALAJI%20AMBERAO&am=1500&cu=INR&tn=YouTube%20Monetization%20Issue%20Solve">Pay <span class="js-amt">₹1,500</span></a>
   </div>
 </div>
 
 <script>
 (function(){
+  var BASE_PRICE = 1500;
+  var COUPON_PRICE = 999;
+  var COUPON_CODE = 'FIRST';
+  var couponApplied = false;
+
+  function fmt(n){ return '₹' + n.toLocaleString('en-IN'); }
+  function currentAmount(){ return couponApplied ? COUPON_PRICE : BASE_PRICE; }
+  function amountLabel(){
+    return fmt(currentAmount()) + (couponApplied ? ' (coupon FIRST applied, saved ₹501)' : '');
+  }
+  function upiLink(){
+    return 'upi://pay?pa=9767690848-2@ibl&pn=JAI%20BALAJI%20AMBERAO&am=' + currentAmount()
+      + '&cu=INR&tn=YouTube%20Monetization%20Issue%20Solve';
+  }
+  function renderPrice(){
+    document.querySelectorAll('.js-amt').forEach(function(el){ el.textContent = fmt(currentAmount()); });
+    document.querySelectorAll('.js-was').forEach(function(el){ el.hidden = !couponApplied; });
+    document.getElementById('payBtn').href = upiLink();
+    document.getElementById('stickyPayBtn').href = upiLink();
+  }
+
+  var couponInput = document.getElementById('couponCode');
+  var couponMsg = document.getElementById('couponMsg');
+  var couponRemove = document.getElementById('couponRemove');
+  function showCouponMsg(text, ok){
+    couponMsg.textContent = text;
+    couponMsg.className = 'coupon-msg show ' + (ok ? 'ok' : 'err');
+  }
+  function applyCoupon(){
+    var code = couponInput.value.trim().toUpperCase();
+    if(code === COUPON_CODE){
+      couponApplied = true;
+      couponInput.value = COUPON_CODE;
+      couponInput.disabled = true;
+      document.getElementById('couponApply').disabled = true;
+      couponRemove.hidden = false;
+      showCouponMsg('Coupon applied — you save ₹501. Pay ₹999 instead of ₹1,500.', true);
+    } else {
+      couponApplied = false;
+      couponRemove.hidden = true;
+      showCouponMsg(code ? 'This coupon code is not valid. Price remains ₹1,500.'
+                         : 'Please enter a coupon code.', false);
+    }
+    renderPrice();
+  }
+  document.getElementById('couponApply').addEventListener('click', applyCoupon);
+  couponInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyCoupon(); }
+  });
+  couponRemove.addEventListener('click', function(){
+    couponApplied = false;
+    couponInput.value = '';
+    couponInput.disabled = false;
+    document.getElementById('couponApply').disabled = false;
+    couponRemove.hidden = true;
+    couponMsg.textContent = '';
+    couponMsg.className = 'coupon-msg';
+    renderPrice();
+  });
+  renderPrice();
+
   var issueSelect = document.getElementById('fIssue');
   var note = document.getElementById('selectedNote');
   var cards = document.querySelectorAll('.issue');
@@ -646,7 +732,7 @@
       card.setAttribute('aria-pressed','true');
       var issue = card.getAttribute('data-issue');
       issueSelect.value = issue;
-      note.textContent = 'Selected issue: ' + issue + '. Now pay ₹999 using the QR code below and submit your UTR.';
+      note.textContent = 'Selected issue: ' + issue + '. Now pay ' + fmt(currentAmount()) + ' using the QR code below and submit your UTR.';
       note.classList.add('show');
     });
   });
@@ -699,10 +785,11 @@
       ['WhatsApp', phone],
       ['Channel', channel],
       ['Issue', issue],
-      ['Amount paid', '₹999'],
+      ['Amount paid', amountLabel()],
       ['UTR / Transaction ID', utr],
       ['Date', dateStr]
     ];
+    if(couponApplied) rows.push(['Coupon', 'FIRST']);
     if(extra) rows.push(['Note', extra]);
 
     summary.innerHTML = '';
@@ -722,10 +809,11 @@
       'WhatsApp: ' + phone,
       'Channel: ' + channel,
       'Issue: ' + issue,
-      'Amount Paid: ₹999',
+      'Amount Paid: ' + amountLabel(),
       'UTR / Transaction ID: ' + utr,
       'Date: ' + dateStr
     ];
+    if(couponApplied) lines.push('Coupon: FIRST');
     if(extra) lines.push('Note: ' + extra);
     lines.push('--------------------------------');
     lines.push('I have attached my payment screenshot. Please verify my payment and provide access. Thank you.');
